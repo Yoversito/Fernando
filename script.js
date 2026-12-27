@@ -51,7 +51,7 @@ let adelantosFernando = [
     { monto: 100, fecha: "12/07/2026" },
     { monto: 150, fecha: "30/08/2026" },
     { monto: 50, fecha: "14/09/2026" },
-     { monto: 50, fecha: "23/09/2026" },
+    { monto: 50, fecha: "23/09/2026" },
     { monto: 100, fecha: "01/10/2026" },
     { monto: 100, fecha: "16/11/2026" },
     { monto: 100, fecha: "27/12/2026" },
